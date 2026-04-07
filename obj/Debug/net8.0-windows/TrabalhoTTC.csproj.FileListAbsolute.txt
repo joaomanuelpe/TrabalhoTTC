@@ -1,0 +1,16 @@
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\bin\Debug\net8.0-windows\TrabalhoTTC.exe
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\bin\Debug\net8.0-windows\TrabalhoTTC.deps.json
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\bin\Debug\net8.0-windows\TrabalhoTTC.runtimeconfig.json
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\bin\Debug\net8.0-windows\TrabalhoTTC.dll
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\bin\Debug\net8.0-windows\TrabalhoTTC.pdb
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\obj\Debug\net8.0-windows\TrabalhoTTC.Form1.resources
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\obj\Debug\net8.0-windows\TrabalhoTTC.csproj.GenerateResource.cache
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\obj\Debug\net8.0-windows\TrabalhoTTC.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\obj\Debug\net8.0-windows\TrabalhoTTC.AssemblyInfoInputs.cache
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\obj\Debug\net8.0-windows\TrabalhoTTC.AssemblyInfo.cs
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\obj\Debug\net8.0-windows\TrabalhoTTC.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\obj\Debug\net8.0-windows\TrabalhoTTC.dll
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\obj\Debug\net8.0-windows\refint\TrabalhoTTC.dll
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\obj\Debug\net8.0-windows\TrabalhoTTC.pdb
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\obj\Debug\net8.0-windows\TrabalhoTTC.genruntimeconfig.cache
+C:\Users\Usuario\Programas\C#\TrabalhoTTC\TrabalhoTTC\obj\Debug\net8.0-windows\ref\TrabalhoTTC.dll
