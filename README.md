@@ -1,22 +1,21 @@
-# Projeto Reconhecimento de Placas de Veículos
+# Projeto Processamento de Imagens
 
 ## Tecnologias Utilizadas
 
-C#  
+Linguagem de programação utilizada no projeto  
 
 ## Descrição
 
-Este projeto consiste no desenvolvimento de um sistema de reconhecimento de placas de veículos utilizando técnicas de Visão Computacional.
+Este projeto consiste na implementação de técnicas básicas de processamento de imagens, desenvolvido no contexto da disciplina de Visão Computacional.
 
-A aplicação realiza o processamento de imagens para identificar e extrair informações de placas veiculares, utilizando métodos de detecção, segmentação e reconhecimento de caracteres.
+A aplicação realiza a detecção de bordas utilizando o filtro de Sobel, além de explorar operações baseadas em vizinhança de 8 pixels, permitindo a análise e manipulação de imagens digitais.
 
 ## Funcionalidades
 
-Detecção de placas de veículos em imagens  
-Segmentação da região da placa  
-Reconhecimento de caracteres da placa  
-Processamento de imagens para melhoria da detecção  
+Aplicação do filtro de Sobel para detecção de bordas  
+Processamento de imagens com base em vizinhança de 8 pixels  
+Manipulação de imagens digitais  
 
 ## Objetivo
 
-O objetivo do projeto é aplicar conceitos de Visão Computacional na construção de um sistema capaz de reconhecer placas de veículos, contribuindo para o entendimento prático de técnicas de análise e interpretação de imagens.
+O objetivo do projeto é aplicar conceitos fundamentais de Visão Computacional, proporcionando uma compreensão prática de técnicas de processamento de imagens e análise de características visuais.
